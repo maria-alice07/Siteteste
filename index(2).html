@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rita Maia | Lash Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8f4;
+    color: #514735;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --gold: #b99a50;
+    --dark-gold: #96783a;
+    --cream: #faf8f4;
+    --white: #ffffff;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: #fffdf9;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eadfc9;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+    color: var(--dark-gold);
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #625945;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.agendar {
+    background: var(--dark-gold);
+    color: white !important;
+    padding: 12px 20px;
+    border-radius: 3px;
+}
+
+/* INÍCIO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 65px 10%;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.subtitulo {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    font-size: 14px;
+    color: #827967;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 14px 25px;
+    background: var(--dark-gold);
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.botao:hover {
+    background: #725b2d;
+    transform: translateY(-3px);
+}
+
+.hero-img {
+    width: 43%;
+    position: relative;
+}
+
+.hero-img img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border: 10px solid white;
+    box-shadow: 0 10px 30px #00000012;
+}
+
+/* FRASE */
+
+.frase {
+    background: #f0e9db;
+    padding: 28px 15px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #887343;
+    font-size: 20px;
+}
+
+/* SERVIÇOS */
+
+.servicos {
+    padding: 80px 8%;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.titulo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.titulo p {
+    color: #827967;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #eee5d5;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px #00000012;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.preco {
+    color: var(--dark-gold);
+    font-size: 19px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--dark-gold);
+    font-size: 12px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 3px;
+}
+
+/* SOBRE */
+
+.sobre {
+    background: #f0e9db;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.sobre p {
+    max-width: 650px;
+    margin: auto;
+    color: #776e5d;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* CONTATO */
+
+.contato {
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.contato h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+.contato p {
+    color: #827967;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.contato a {
+    display: inline-block;
+    margin: 7px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #eee7da;
+    text-align: center;
+    padding: 25px 15px;
+    color: #827967;
+    font-size: 11px;
+}
+
+footer strong {
+    color: var(--dark-gold);
+}
+
+/* CELULAR */
+
+@media (max-width: 850px) {
+
+    header {
+        padding: 12px 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .logo h2 {
+        font-size: 25px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    nav .agendar {
+        padding: 9px 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-img {
+        width: 100%;
+    }
+
+    .hero-img img {
+        height: 350px;
+    }
+
+    .frase {
+        font-size: 16px;
+    }
+
+    .servicos {
+        padding: 60px 5%;
+    }
+
+    .titulo h2 {
+        font-size: 32px;
+    }
+
+    .produtos {
+        gap: 12px;
+    }
+
+    .card img {
+        height: 190px;
+    }
+
+    .card-info {
+        padding: 15px 7px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+    .preco {
+        font-size: 16px;
+    }
+
+    .sobre h2,
+    .contato h2 {
+        font-size: 32px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="assets/logo-rita-maia.jpg" alt="Rita Maia">
+        <div>
+            <h2>Rita Maia</h2>
+            <span>LASH DESIGNER</span>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="agendar">Agendar</a>
+    </nav>
+
+</header>
+
+<!-- INÍCIO -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-text">
+
+        <div class="subtitulo">Beleza em cada detalhe</div>
+
+        <h1>
+            Seu olhar merece um toque de
+            <span>elegância.</span>
+        </h1>
+
+        <p>
+            Realce sua beleza com delicadeza e sofisticação.
+            Descubra o procedimento ideal para valorizar
+            ainda mais o seu olhar.
+        </p>
+
+        <a class="botao"
+        href="https://wa.me/5588992732454"
+        target="_blank">
+            AGENDAR HORÁRIO
+        </a>
+
+    </div>
+
+    <div class="hero-img">
+        <img src="assets/volume-gringa.jpg"
+        alt="Extensão de cílios">
+    </div>
+
+</section>
+
+<div class="frase">
+    ✧ Sua beleza, sua essência, seu olhar. ✧
+</div>
+
+<!-- SERVIÇOS -->
+
+<section class="servicos" id="servicos">
+
+    <div class="titulo">
+
+        <small>NOSSOS PROCEDIMENTOS</small>
+
+        <h2>Conheça nossos serviços</h2>
+
+        <p>
+            Escolha seu estilo favorito e agende seu momento de cuidado.
+        </p>
+
+    </div>
+
+    <div class="produtos">
+
+        <div class="card">
+            <img src="assets/volume-gringa.jpg" alt="Volume Gringa">
+            <div class="card-info">
+                <h3>Volume Gringa</h3>
+                <div class="preco">R$ 140,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Gringa"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/volume-egipcio.jpg" alt="Volume Egípcio">
+            <div class="card-info">
+                <h3>Volume Egípcio</h3>
+                <div class="preco">R$ 110,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Egipcio"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/volume-brasileiro.jpg" alt="Volume Brasileiro">
+            <div class="card-info">
+                <h3>Volume Brasileiro</h3>
+                <div class="preco">R$ 120,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Brasileiro"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/fox-eyes.jpg" alt="Fox Eyes">
+            <div class="card-info">
+                <h3>Fox Eyes</h3>
+                <div class="preco">R$ 130,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Fox%20Eyes"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/volume-glamour.jpg" alt="Volume Glamour">
+            <div class="card-info">
+                <h3>Volume Glamour</h3>
+                <div class="preco">R$ 130,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Glamour"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/cilios-docinho.jpg" alt="Cílios Docinho">
+            <div class="card-info">
+                <h3>Cílios Docinho</h3>
+                <div class="preco">R$ 120,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Cilios%20Docinho"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/brow-lamination.jpg" alt="Brow Lamination">
+            <div class="card-info">
+                <h3>Brow Lamination</h3>
+                <div class="preco">R$ 40,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Brow%20Lamination"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/lash-lifting.jpg" alt="Lash Lifting">
+            <div class="card-info">
+                <h3>Lash Lifting</h3>
+                <div class="preco">R$ 50,00</div>
+                <a href="https://wa.me/5588992732454?text=Quero%20agendar%20Lash%20Lifting"
+                target="_blank">AGENDAR</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SOBRE -->
+
+<section class="sobre" id="sobre">
+
+    <div class="subtitulo">RITA MAIA LASH DESIGNER</div>
+
+    <h2>Um olhar que encanta.</h2>
+
+    <p>
+        Cada detalhe importa. Nosso propósito é proporcionar
+        uma experiência especial, com cuidado, delicadeza
+        e dedicação em cada atendimento.
+
+        Aqui, sua beleza é valorizada e seu olhar ganha
+        ainda mais personalidade.
+    </p>
+
+</section>
+
+<!-- CONTATO -->
+
+<section class="contato" id="contato">
+
+    <div class="subtitulo">VAMOS AGENDAR?</div>
+
+    <h2>Seu momento começa aqui.</h2>
+
+    <p>
+        Entre em contato e consulte os horários disponíveis.
+    </p>
+
+    <a class="botao"
+    href="https://wa.me/5588992732454"
+    target="_blank">
+        WHATSAPP
+    </a>
+
+    <a class="botao"
+    href="https://www.instagram.com/ritinhalash_/"
+    target="_blank">
+        INSTAGRAM
+    </a>
+
+    <p style="margin-top:20px;">
+        @ritinhalash_
+    </p>
+
+    <p>
+        WhatsApp: (88) 99273-2454
+    </p>
+
+</section>
+
+
+</body>
+</html>
